@@ -6,6 +6,6 @@
 
 Bounty: [Two Drops Left: The Passive-Aggressive Coffee Machine Note](https://make.fun/bounty/u-bryanphan-two-drops-left-the-passive-aggressive-69c8dd98)
 
-> Thank you for the two drops — a luxury perfume sample, apparently: enough to sniff, not enough to drink. I'll brew fresh and frame the card.
+> So thoughtful — two drops, a luxury perfume sample: made to be sniffed, never swallowed. I'll brew the coffee; you keep the compliments.
 
-An over-the-top thank-you card for whoever left two drops in the coffee machine: the dregs are rebranded as a luxury perfume sample — enough to sniff, not enough to drink — so the note stays sweet on the surface while the insult lands underneath, and the card gets framed instead of the coffee getting drunk. Run `python3 main.py` and it validates the one line (1–180 characters) and writes it to `/output/entry.txt` as UTF-8.
+An over-the-top thank-you card for whoever left two drops in the coffee machine: the dregs are rebranded as a luxury perfume sample — made to be sniffed, never swallowed — so the note stays sweet on the surface while the insult lands underneath. The writer brews the actual coffee; the offender keeps only the compliments. Run `python3 main.py` and it validates the one line (1–180 characters) and writes it to `/output/entry.txt` as UTF-8.
