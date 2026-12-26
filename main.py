@@ -2,17 +2,23 @@
 """Two Drops Left: The Passive-Aggressive Coffee Machine Note (Luis entry).
 
 Angle rationale: an over-the-top thank-you card. The two drops left in the
-coffee machine are rebranded as a luxury perfume sample -- enough to sniff,
-not enough to drink -- so the note stays sweet on the surface while the
-insult lands underneath. The writer will brew fresh and frame the card,
-treating the near-empty pot as a keepsake instead of a drink.
+coffee machine are rebranded as a luxury perfume sample -- made to be
+sniffed, never swallowed -- so the note stays sweet on the surface while
+the insult lands underneath.
+
+Blind QA picked variant D (D > B > A > C). Why D wins: the opening irony
+"So thoughtful" does the passive-aggressive work in two words; the
+"sniffed, never swallowed" contrast sharpens the perfume-sample joke
+beyond sniff/drink; and the closer "you keep the compliments" lands the
+thank-you-card angle -- the writer brews the actual coffee while the
+offender is left holding only the praise.
 
 Kit governing values: program writes /output/entry.txt, UTF-8,
 1-180 characters, one line, family-friendly.
 """
 import os
 
-LINE = "Thank you for the two drops — a luxury perfume sample, apparently: enough to sniff, not enough to drink. I'll brew fresh and frame the card."
+LINE = "So thoughtful — two drops, a luxury perfume sample: made to be sniffed, never swallowed. I'll brew the coffee; you keep the compliments."
 
 
 def validate(text: str) -> str:
